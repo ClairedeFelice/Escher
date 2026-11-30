@@ -6,7 +6,7 @@ Escher: An interactive R Shiny web application for rapid drug combination synerg
 **Escher** is an open-source, user-friendly R Shiny application designed for the rapid evaluation and visualization of drug combination synergy. By simply copying and pasting raw experimental dose-response data (typically expressed as percentage of control) directly into the interface, researchers can immediately compute, customize, and export synergy landscapes without coding skills or complex file reformatting.
 
 ### Key Features
-* **Zero-code workflow:** Direct copy-paste input from spreadsheet software (e.g., Excel, GraphPad Prism), currently supporting 9×9 dose-response matrices.
+* **Zero-code workflow:** Direct copy-paste input from spreadsheet software (e.g., Excel), currently supporting 9×9 dose-response matrices.
 * **Custom experimental metadata:** Easily specify the names of both tested compounds and define the concentration ranges across the entire matrix.
 * **Dose-response visualization:** Automated single-agent dose-response curves for both compounds alongside color-coded combination response matrices.
 * **Multi-model synergy scoring:** Automated calculation and interactive matrix visualization of **Highest Single Agent (HSA)**, **Bliss independence**, and **Loewe additivity** scores.
