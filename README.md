@@ -43,10 +43,10 @@ shiny::runApp()
 ```
 
 3. **Configure compounds & concentrations:** Enter the names of **Drug 1** and **Drug 2**, and specify the tested concentrations for each axis of the 9×9 matrix.
-4. **Input your data:** Copy your 9×9 dose-response matrix (percentage of control viability) from Excel or Prism and paste it directly into the Escher input box.
+4. **Input your data:** Copy your 9×9 dose-response matrix (percentage of control viability) and paste it directly into the Escher input box.
 5. **Analyze synergy:** Select your reference model (**HSA**, **Bliss**, or **Loewe**) to compute synergy scores and view interactive landscapes.
 6. **Customize in the "Design" tab:** Switch to the **Design** tab to adjust plot formatting, visual parameters, and styling.
-7. **Export figures:** Download your customized plots directly in **`.png`** or **`.jpg`** format.
+7. **Export figures:** Run and Download your customized plots directly in **`.png`** or **`.jpg`** format.
 
 ## Example Data
 
