@@ -1,10 +1,6 @@
 # Escher
 Escher: An interactive R Shiny web application for rapid drug combination synergy analysis and visualization (HSA, Bliss, Loewe models, etc.) from dose-response matrices. 
 
-# Escher
-
-**Escher: An interactive R Shiny web application for rapid drug combination synergy analysis and visualization (HSA, Bliss, Loewe models, etc.) from dose-response matrices.**
-
 ## Overview
 
 **Escher** is an open-source, user-friendly R Shiny application designed for the rapid evaluation and visualization of drug combination synergy. By simply copying and pasting raw experimental dose-response data (typically expressed as percentage of control) directly into the interface, researchers can immediately compute, customize, and export synergy landscapes without coding skills or complex file reformatting.
